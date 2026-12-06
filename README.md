@@ -1,4 +1,26 @@
-# FPL19: NumPy Array Analyzer
+---
+
+# FPL23: Student Performance Analytics
+
+**Assignment:** FPL23
+
+## Description
+A Python program that analyzes student marks and attendance using Pandas.
+
+## Features
+- Calculates individual student averages.
+- Calculates class average.
+- Identifies the topper.
+- Checks pass/fail conditions.
+- Counts passing students.
+- Displays failed students.
+- Exports results to student_report.csv.
+
+## Run the program
+python3 fpl23_student_analytics.py
+
+## Documentation
+See [FPL23_README.md](FPL23_README.md) for complete details.# FPL19: NumPy Array Analyzer
 
 **Assignment:** FPL19  
 **Marks:** 5
