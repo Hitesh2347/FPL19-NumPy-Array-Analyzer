@@ -1,0 +1,58 @@
+
+FPL24: Sales Data Analysis and Category Report
+
+SAMPLE 1: Repeated Product
+
+Input:
+5
+Laptop Electronics 2 500
+Phone Electronics 3 200
+Chair Furniture 4 50
+Laptop Electronics 1 500
+Desk Furniture 2 100
+
+Output:
+Total Revenue: 2500.00
+Top Product: Laptop
+Category-wise Revenue:
+Electronics: 2100.00
+Furniture: 400.00
+
+
+SAMPLE 2: Tied Product Revenue
+
+Input:
+5
+Apple Electronics 1 100
+Apple Grocery 1 100
+Banana Grocery 2 100
+Cherry Electronics 1 150
+Dates Grocery 1 50
+
+Output:
+Total Revenue: 600.00
+Top Product: Apple
+Category-wise Revenue:
+Electronics: 250.00
+Grocery: 350.00
+
+
+SAMPLE 3: Multiple Categories and Repeated Product
+
+Input:
+6
+Mobile Electronics 2 150
+Shirt Clothing 3 40
+Laptop Electronics 1 500
+Jeans Clothing 2 60
+Mobile Electronics 1 150
+Watch Accessories 2 75
+
+Output:
+Total Revenue: 1340.00
+Top Product: Laptop
+Category-wise Revenue:
+Accessories: 150.00
+Clothing: 240.00
+Electronics: 950.00
+
